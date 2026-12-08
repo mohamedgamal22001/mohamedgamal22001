@@ -10,7 +10,7 @@ Currently a Web Developer at **Pro Star** (on-site in Mansoura), with freelance 
 
 ## What I build
 
-- **Laravel APIs** — authentication, authorization, notifications, scheduling, and clean database design
+- **Laravel applications and APIs** — authentication, authorization, notifications, scheduling, and database design
 - **WordPress websites** — custom-coded themes converted from Figma, Elementor builds, and WooCommerce stores
 - **E-commerce stores** — WooCommerce, Shopify, and Salla
 
@@ -18,11 +18,10 @@ Currently a Web Developer at **Pro Star** (on-site in Mansoura), with freelance 
 
 | Project | Highlights |
 |---|---|
-| [Event Management API](https://github.com/mohamedgamal22001/event-management-api) | Laravel 11 REST API for events and attendees, Sanctum authentication, scheduler reminders, notifications, and rate limiting |
-| [Authentication System](https://github.com/mohamedgamal22001/Authentication) | OTP verification, passwordless login, social login with Socialite, sessions, and roles & permissions |
-| [Car Workshop API](https://github.com/mohamedgamal22001/car-workshop) | Laravel 12 API for workshops, customers, vehicles, and job orders with media attachments and status history; JWT authentication |
-| [Book Review System](https://github.com/mohamedgamal22001/book-review) | Books and star ratings with query scopes, aggregations, popular/highest-rated listings, and cached queries |
-| [Task Management System](https://github.com/mohamedgamal22001/task-list) | Laravel web app with full task CRUD, completion toggling, pagination, Blade, Tailwind CSS, and Alpine.js |
+| [Event Management API](https://github.com/mohamedgamal22001/event-management-api) | Laravel 12 event management API with Sanctum authentication and event resources |
+| [Authentication Application](https://github.com/mohamedgamal22001/Authentication) | Laravel 12 web app with account verification, passwordless and social sign-in, session management, and application-defined role relationships |
+| [Book Review System](https://github.com/mohamedgamal22001/book-review) | Laravel 10 book listings with title search, rating and review aggregates, filters, and caching |
+| [Task List](https://github.com/mohamedgamal22001/task-list) | Laravel 10 web app with task CRUD, completion toggling, and pagination |
 
 ## Live WordPress work
 
@@ -37,7 +36,7 @@ More live websites and Salla stores are listed in my [portfolio](https://mohamed
 
 ## Tech stack
 
-**Backend:** PHP · Laravel · MySQL · RESTful APIs · Eloquent ORM · Sanctum · Socialite · JWT · OOP / SOLID
+**Backend:** PHP · Laravel · MySQL · RESTful APIs · Eloquent ORM · Sanctum · Socialite · OOP / SOLID
 
 **WordPress & e-commerce:** WordPress · Figma → WordPress · Custom Themes · Elementor · WooCommerce · Shopify · Salla
 
